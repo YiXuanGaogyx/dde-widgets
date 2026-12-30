@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2021 - 2023 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2021-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -172,7 +172,7 @@ void NotifyCenterWidget::updateDisplayOfRemainingNotification()
                 m_bottomTipLayout->parentWidget()->show();
                 m_expandRemaining->show();
             }
-            m_expandRemaining->setText(tr("%1 more notifications").arg(QString::number(rowCount)));
+            m_expandRemaining->setText(tr("%n more notifications", nullptr, rowCount));
             m_bottomTipLayout->setCurrentWidget(m_expandRemaining);
         } else {
             m_bottomTipLayout->parentWidget()->hide();

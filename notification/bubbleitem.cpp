@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2021 - 2023 UnionTech Software Technology Co., Ltd.
+// SPDX-FileCopyrightText: 2021-2026 UnionTech Software Technology Co., Ltd.
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -233,9 +233,9 @@ void BubbleItem::onRefreshTime()
         if (minute == 0) {
             text =  tr("Just now");
         } else if (minute > 0 && minute < 60) {
-            text = tr("%1 minutes ago").arg(minute);
+            text = tr("%n minutes ago", nullptr, minute);
         } else {
-            text = tr("%1 hours ago").arg(minute / 60);
+            text = tr("%n hours ago", nullptr, minute / 60);
         }
     } else if (elapsedDay >= 1 && elapsedDay < 2) {
         text = tr("Yesterday ") + " " + bubbleDateTime.toString("hh:mm");
